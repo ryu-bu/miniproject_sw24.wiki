@@ -31,6 +31,8 @@ Please refer to the following tree for the file hierarchy.
 │   │   ├── LoginScreen.js
 │   │   └── MainScreen.js
 │   └── yarn.lock
+├── img
+│   └── mini_project.png
 └── restapi
     ├── Dockerfile
     ├── README.md
@@ -41,8 +43,8 @@ Please refer to the following tree for the file hierarchy.
     └── resources
         └── Ingredients.py
 
-6 directories, 22 files
+7 directories, 23 files
 ```
 
 ## Architecture 
-
+![architecture image](https://github.com/ryu-bu/miniproject_sw24/blob/main/img/mini_project.png)
