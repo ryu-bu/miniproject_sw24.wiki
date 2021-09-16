@@ -1,5 +1,4 @@
 # Fall 2021 Senior Design Mini Project Timeline & Comments
-## Ryuichi Ohhata & Olivier Chen
 
 ###  Tuesday, September 7
 > 5:15 PM - 6 PM @Kilichand Center
