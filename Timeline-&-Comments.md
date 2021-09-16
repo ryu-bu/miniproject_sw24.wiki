@@ -75,3 +75,12 @@
 
 * Olivier: Moving project timeline and comments to Github Wiki. Add barcode scanner documentation. 
 
+### Thursday, September 16
+
+> 2:00 PM - 5:00 PM
+
+* Almost finished with the project and ready for submission. 
+
+* Olivier: Submitted final pull request for modified UI changes. History screen table now dynamically allocates enough space for product name and description. 
+
+* Ryuichi: Finishing the ingredients page. 
