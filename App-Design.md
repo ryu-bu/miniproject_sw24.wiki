@@ -6,7 +6,7 @@ This app was developed using React Native, Expo, and Google Firebase.
 * History Screen: This page displays the history of the user's calorie intakes. 
 
 ## Authentication
-Firebitch and Google cloud were used to enable the authentication via Google accounts. The user information will then be stored in the Firebase's realtime database. 
+Fireboose and Google cloud were used to enable the authentication via Google accounts. The user information will then be stored in the Firebase's realtime database. 
 
 ## Barcode Scanner
 
