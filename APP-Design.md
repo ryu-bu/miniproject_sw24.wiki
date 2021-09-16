@@ -1,5 +1,3 @@
-# App Design
-
 This app was developed using React Native, Expo, and Google Firebase.
 
 ### Pages
@@ -26,7 +24,7 @@ The app calls the REST API hosted at https://restapi-miniproject.herokuapp.com/c
 ```
 
 
-The details on this API are discussed in the REST API  wiki page. 
+The details on this API are discussed in the [REST API wiki page](https://github.com/ryu-bu/miniproject_sw24/wiki/REST-API). 
 
 
 
