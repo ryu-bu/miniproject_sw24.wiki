@@ -11,7 +11,7 @@ Firebase and Google cloud were used to enable the authentication via Google acco
 ## Barcode Scanner
 
 ## API Call
-The app calls the REST API hosted at https://restapi-miniproject.herokuapp.com/calories-record, with the serving number in a query parameter and the barcode in its POST call. Following is an API POST request format:
+The app calls the REST API hosted at https://restapi-miniproject.herokuapp.com/calories-record, with the serving number in a query parameter and the barcode in its POST call once the user scan a barcode, input the serving number, then hit the Get Calories button. Following is an API POST request format:
 
 **URL**: `https://restapi-miniproject.herokuapp.com/calories-record?type=barcode&servings={serving_number}` <br>
 **POST Request Body**:
@@ -22,9 +22,52 @@ The app calls the REST API hosted at https://restapi-miniproject.herokuapp.com/c
     "barcode": "string"
 }
 ```
+**Return message**
+```
+{
+    "message": "string",
+    "calories": int,
+    "product_name": "string"
+}
+```
+The details on this API are discussed in the [REST API wiki page](https://github.com/ryu-bu/miniproject_sw24/wiki/REST-API). The barcode, product's name, number of servings, calories, and the date and time recorded will be stored to the Firestore, which is discussed in the following section.
+
+## Firebase Firestore
+As mentioned in the Authentication section, Firebase authentication and realtime database are used for the user login. Firestore, a different database that is specialized in querying and handling large data, is also used to record the user's intakes. Following is the Firestore's structure.
+
+/Users/{uid}/calories-record/{time_recorded} . All the users are stored under the Users collection as documents, and the calories-record collection has the user's intake documents with the record time as their keys. 
+
+## Environmental variables 
+In order to make the app work, config.js needs to be put under the app directory, with the following variables with the Firebase credentials and OAuth2 Client ID:
+```
+export const firebaseConfig = {
+
+    apiKey: "user_defined",
+
+    authDomain: "user_defined",
+  
+    databaseURL: "user_defined",
+  
+    projectId: "user_defined",
+  
+    storageBucket: "user_defined",
+  
+    messagingSenderId: "user_defined",
+  
+    appId: "user_defined",
+  
+    measurementId: "user_defined"
+  
+
+};
+
+export const iosClientConfig = {
+    IOS_CLIENT_ID: "user_defined"
+}
 
 
-The details on this API are discussed in the [REST API wiki page](https://github.com/ryu-bu/miniproject_sw24/wiki/REST-API). 
+export const restApiConfig = {
+    ENDPOINT: "https://restapi-miniproject.herokuapp.com"
+}
 
-
-
+```
