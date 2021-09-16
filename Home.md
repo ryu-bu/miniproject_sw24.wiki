@@ -6,6 +6,8 @@ Our goals are to:
 2. Scan a barcode of a food product to get calories
 3. Show the history of  user's intakes 
 
+## Local Deployment
+Please refer to the README files in app and restapi directories for their local deployments instructions. 
 
 ## File Hierarchy
 The root directly consists of two directories: app for the mobile application, and restapi for the REST API service.<br>
