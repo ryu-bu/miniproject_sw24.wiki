@@ -6,6 +6,8 @@ Our goals are to:
 2. Scan a barcode of a food product to get calories
 3. Show the history of  user's intakes 
 
+**Only works on IOS devices**
+
 ## This wiki also has the following documentations:
 * [App Design](https://github.com/ryu-bu/miniproject_sw24/wiki/App-Design)
 * [REST API](https://github.com/ryu-bu/miniproject_sw24/wiki/REST-API)
