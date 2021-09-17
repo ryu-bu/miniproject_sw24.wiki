@@ -6,6 +6,11 @@ Our goals are to:
 2. Scan a barcode of a food product to get calories
 3. Show the history of  user's intakes 
 
+## This wiki also has the following documentations:
+* [App Design](https://github.com/ryu-bu/miniproject_sw24/wiki/App-Design)
+* [REST API](https://github.com/ryu-bu/miniproject_sw24/wiki/REST-API)
+* [Timeline & Comments](https://github.com/ryu-bu/miniproject_sw24/wiki/Timeline-&-Comments)
+
 ## Local Deployment
 Please refer to the README files in app and restapi directories for their local deployments instructions. 
 
