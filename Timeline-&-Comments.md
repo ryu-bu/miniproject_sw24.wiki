@@ -83,4 +83,4 @@
 
 * Olivier: Submitted final pull request for modified UI changes. History screen table now dynamically allocates enough space for product name and description. 
 
-* Ryuichi: Finishing the ingredients page. 
+* Ryuichi: Finishing the ingredients page and final write-ups for the documentation. 
