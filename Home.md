@@ -59,3 +59,6 @@ Please refer to the following tree for the file hierarchy.
 
 ## Architecture 
 ![architecture image](https://github.com/ryu-bu/miniproject_sw24/blob/main/img/mini_project.png)
+
+## Demo
+https://drive.google.com/file/d/1hIsCCWGG2JZvpBYVOTItFOG3IsK6jRVI/view?usp=sharing
