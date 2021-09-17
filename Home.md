@@ -22,6 +22,7 @@ Please refer to the following tree for the file hierarchy.
 ├── README.MD
 ├── app
 │   ├── App.js
+│   ├── README.md
 │   ├── app.json
 │   ├── assets
 │   │   ├── adaptive-icon.png
@@ -40,17 +41,18 @@ Please refer to the following tree for the file hierarchy.
 │   └── yarn.lock
 ├── img
 │   └── mini_project.png
-└── restapi
-    ├── Dockerfile
-    ├── README.md
-    ├── app.py
-    ├── models
-    │   └── ingredient_model.py
-    ├── requirements.txt
-    └── resources
-        └── Ingredients.py
+├── restapi
+│   ├── Dockerfile
+│   ├── README.md
+│   ├── app.py
+│   ├── models
+│   │   └── ingredient_model.py
+│   ├── requirements.txt
+│   └── resources
+│       └── Ingredients.py
+└── yarn.lock
 
-7 directories, 23 files
+7 directories, 25 files
 ```
 
 ## Architecture 
