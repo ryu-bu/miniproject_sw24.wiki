@@ -8,6 +8,8 @@ Our goals are to:
 
 **Only works on IOS devices**
 
+Please contact Ryuichi Ohhata at ryu74@bu.edu for credentials for testing. 
+
 ## This wiki also has the following documentations:
 * [App Design](https://github.com/ryu-bu/miniproject_sw24/wiki/App-Design)
 * [REST API](https://github.com/ryu-bu/miniproject_sw24/wiki/REST-API)
